@@ -1,0 +1,32 @@
+教学演示虚构数据，非真实统计
+
+决策树规则（max_depth=4, min_samples_leaf=5，全量 200 条训练，仅用于解释）
+
+|--- overdue_count <= 0.50
+|   |--- avg_monthly_spend <= 683.59
+|   |   |--- class: 0
+|   |--- avg_monthly_spend >  683.59
+|   |   |--- class: 0
+|--- overdue_count >  0.50
+|   |--- overdue_count <= 1.50
+|   |   |--- balance <= 258162.30
+|   |   |   |--- age <= 37.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- age >  37.50
+|   |   |   |   |--- class: 0
+|   |   |--- balance >  258162.30
+|   |   |   |--- age <= 42.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- age >  42.50
+|   |   |   |   |--- class: 1
+|   |--- overdue_count >  1.50
+|   |   |--- age <= 34.50
+|   |   |   |--- balance <= 151012.16
+|   |   |   |   |--- class: 1
+|   |   |   |--- balance >  151012.16
+|   |   |   |   |--- class: 1
+|   |   |--- age >  34.50
+|   |   |   |--- product_count <= 2.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- product_count >  2.50
+|   |   |   |   |--- class: 1
